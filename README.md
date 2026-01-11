@@ -1,1 +1,3 @@
 # paulMcwhoter11
+
+i might have written my thing on codespaces so nobody can see them...
